@@ -1,0 +1,9 @@
+/build/
+/dist/
+/txt-compare
+*.test
+.DS_Store
+.idea/
+
+/txt-compare-doc/
+/generated_images/

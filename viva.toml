@@ -1,0 +1,16 @@
+[app]
+name = "Txt Compare"
+id = "com.futurehai.txt-compare"
+version = "0.1.3"
+executable = "txt-compare"
+package = "."
+icon = "assets/window.png"
+
+[[app.file_types]]
+name = "Text document"
+extensions = ["txt","log","md","json","xml","csv","yaml","yml","ini","conf","cfg","c","h","cpp","hpp","go","java","js","jsx","ts","tsx","py","rs","sh","sql","html","css","scss"]
+mime = "text/plain"
+
+[mac]
+min_system = "14.0"
+category = "public.app-category.developer-tools"
