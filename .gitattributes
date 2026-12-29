@@ -1,0 +1,2 @@
+# Windows 检出后保留 gofmt 使用的换行符。
+*.go text eol=lf
