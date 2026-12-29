@@ -1,2 +1,6 @@
-# Windows 检出后保留 gofmt 使用的换行符。
-*.go text eol=lf
+# 保持源码、构建清单和内嵌模板在各平台检出时一致。
+* text=auto eol=lf
+
+# 对比样本的换行符本身就是测试数据。
+testdata/** -text
+*.png binary
